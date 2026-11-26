@@ -124,7 +124,7 @@ const KEY='panel-dia-v1';
 let S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY))||null}catch(e){S=null}
  if(!S)S={};
- if(!S.habitos)S.habitos=['Fuera de la cama a mi hora','Móvil lejos mientras trabajo','Entrenamiento hecho','Un bloque de estudio'];
+ if(!S.habitos)S.habitos=['Desayunar bien, a su hora','Comer bien, a su hora','Cenar bien, a su hora','Leer el libro','Hacer el TFM','Trabajos del máster','Deporte','Preparar entrenos'];
  if(S.dia!==hoy()){const tom=S.manana||'';S.dia=hoy();S.prios=[{t:tom,d:false},{t:'',d:false},{t:'',d:false}];S.hechos={};S.bloques=0;S.rescues=0;S.bien='';S.manana='';}
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
